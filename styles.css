@@ -1,17 +1,119 @@
 /* Global Styles */
 body {
-    font-family: "Radio Canada", sans-serif;
+    font-family: "Michroma", sans-serif;
+    font-style: normal;
     margin: 0;
     padding: 0;
-    background-color: #eff7f6;
+    background-color: #f5fafa;
     user-select: none;
 }
 
+/* Layout wrapper */
 #rootWrapper {
-    width: 60%;
-    margin: auto;
+    padding: 8rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
-#resultsContainer {
-    user-select: text;
+/* Title */
+#title {
+    color: #7f48ed;
+    margin: 0;
+    padding: 0;
+    font-size: 2.2rem;
+}
+
+/* Description */
+#description {
+    color: #5c677d;
+    font-size: 0.92rem;
+    margin-top: 1.4rem;
+}
+
+/* Input and Results Wrapper */
+#inputWrapper,
+#resultsWrapper {
+    margin-top: 2.5rem;
+    background-color: white;
+    width: 50rem;
+    padding: 2rem;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px 2px #adb5bd;
+}
+
+#inputTitle,
+#resultsTitle {
+    color: #343a40;
+    font-weight: 600;
+    font-size: 1.3rem;
+}
+
+#userInputData,
+#displayResults {
+    width: 100%;
+    font-size: 1.1rem;
+    height: 15rem;
+    resize: none;
+    border-color: #adb5bd;
+    outline: none;
+    border-radius: 5px;
+    padding: 0.2rem;
+
+    &:focus {
+        border-color: #bde0fe;
+        box-shadow: 0 0 2px 1px #bde0fe;
+    }
+}
+
+#resultsHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Keep Line Break Wrapper */
+#keepLineBreakWrapper {
+    margin: 0.8rem 0;
+    display: flex;
+    align-items: center;
+}
+
+#keepLineBreak {
+    width: 1rem;
+    height: 1rem;
+    margin-bottom: 0;
+}
+
+#keepLineBreakWrapper label {
+    color: #253237;
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-top: 0.1rem;
+    margin-left: 0.2rem;
+}
+
+/* Buttons Wrapper */
+#btnsWrapper {
+    margin-top: 1.5rem;
+}
+
+.btn {
+    background-color: #8437e9;
+    color: #fff;
+    padding: 0.9rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-variant: small-caps;
+
+    &:hover {
+        cursor: pointer;
+        background-color: #9146f4;
+        transition: background-color 180ms ease-in-out;
+    }
+}
+
+#btnClearAll {
+    margin-left: 1rem;
 }

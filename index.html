@@ -7,8 +7,7 @@
     <title>HTML Tag Stripper</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Radio+Canada:ital,wght@0,300..700;1,300..700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
 </head>
@@ -18,17 +17,35 @@
     <main id="rootWrapper">
         <!-- Title -->
         <h1 id="title">HTML Tag Stripper</h1>
+        <!-- Description -->
+        <p id="description">Easily remove HTML tags from your content</p>
         <!-- Input Wrapper -->
         <div id="inputWrapper">
-            <textarea name="userInputData" id="userInputData" rows="15" cols="60"></textarea>
-            <button type="button" id="btnStrip">Strip</button>
+            <!-- Input Title -->
+            <p id="inputTitle">Input HTML</p>
+            <!-- User Input -->
+            <textarea name="userInputData" id="userInputData"></textarea>
+            <!-- Keep Line Break -->
+            <div id="keepLineBreakWrapper">
+                <input type="checkbox" name="keepLineBreak" id="keepLineBreak">
+                <label for="keepLineBreak">Keep line breaks</label>
+            </div>
+            <!-- Buttons -->
+            <div id="btnsWrapper">
+                <button type="button" id="btnStripHTML" class="btn">Strip HTML</button>
+                <button type="button" id="btnClearAll" class="btn">Clear All</button>
+            </div>
         </div>
         <!-- Results Wrapper -->
         <div id="resultsWrapper">
-            <!-- Results Title -->
-            <p id="resultsTitle">Results</p>
-            <!-- Results Container -->
-            <div id="resultsContainer"></div>
+            <div id="resultsHeader">
+                <!-- Results Title -->
+                <p id="resultsTitle">Stripped Text</p>
+                <!-- Copy Results Button -->
+                <button type="button" id="btnCopyResults" class="btn">Copy</button>
+            </div>
+            <!-- Display Results -->
+            <textarea name="displayResults" id="displayResults" readonly></textarea>
         </div>
     </main>
 
